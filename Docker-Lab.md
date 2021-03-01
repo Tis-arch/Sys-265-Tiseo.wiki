@@ -1,0 +1,3 @@
+# Ubuntu VM Setup
+First and foremost, always attach the VM to the LAN. After adding records to the DNS, I was tasked with creating an admin user of my own. adduser is the necessary command, and you'll need to sudo unless you are root. You can then add a user to the admin group by typing usermod -aG adm username. Adm is the name of the admin group, differing from the CentOS group of wheel. Like usual, you can disable SSH root access by editing the config file. **If you still have a problem becoming root user via as your user, visudo as root and under # user privilege specification, type username ALL=(ALL) ALL and save. This manually forces your user to have sudo powers.**
+![](https://i.imgur.com/V22xcO0.png)
